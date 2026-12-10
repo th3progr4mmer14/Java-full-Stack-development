@@ -2,8 +2,8 @@ package aritmetica;
 
 public class Aritmetica{
  
-  int operando1;
-  int operando2;
+  private  int operando1;
+  private  int operando2;
   
   public Aritmetica(int op1, int op2){
     System.out.println("Ejecutando constructor de Aritmetica");
@@ -23,6 +23,14 @@ public class Aritmetica{
     System.out.println("resultado de la resta: " + resultado);
   
     }
+
+    public int getOperando1(){
+      return this.operando1
+  }
+
+    public void getOperando1(int operando1){
+      this operando1 = operando1;
+  }
 
   public static void main(String[] args) {
     System.out.println("*** Ejemplo aritmetica ***");
@@ -47,7 +55,7 @@ public class Aritmetica{
     var aritmetica3 = new Aritmetica();
     aritmetica3.operando1 = 22;
     aritmetica3.operando2 = 33;
-    aritmetica3.sumar();
+    aritmetica3.sumar(); 
     aritmetica3.restar();
 
 

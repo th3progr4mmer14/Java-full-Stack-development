@@ -25,6 +25,11 @@ public class Persona{
     this.apellido = apellido;
   }
 
+  @Override 
+  public String toString(){
+    return "Nombre: " + this.nombre + ", Apellido: " + this.apellido;
+  }
+
   void mostrarPersona(){
     System.out.println("Nombre: " + this.nombre);
     System.out.println("Apellido: " + this.apellido);

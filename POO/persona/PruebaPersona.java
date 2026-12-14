@@ -9,14 +9,6 @@ public static void main(String[] args) {
     objeto1.mostrarPersona();
 
     System.out.println();
-
-    var objeto2 = new Persona("Angel","Mollinedo");
-    objeto2.mostrarPersona();
-
-    objeto2.setNombre("Yoel");
-    System.out.println("El nuevo nombre es: " + objeto2.getNombre());
-    objeto2.setApellido("Lopez");
-    System.out.println("El nuevo apellido es: " + objeto2.getApellido());
-
+    System.out.println(objeto1);    
   }
 }

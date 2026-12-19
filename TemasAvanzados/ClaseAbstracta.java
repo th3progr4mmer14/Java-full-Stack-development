@@ -1,4 +1,3 @@
-import java.lang.ref.SoftReference;
 
 public class ClaseAbstracta{
   public static void main(String[] args) {

@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 
 public class Listas{
@@ -12,8 +13,20 @@ public class Listas{
         miLista.add("Sabado");
         miLista.add("Domingo");
 
-    for(Object elemento: miLista){
-      System.out.println("Dia de la semana: " + elemento);
-    }
+  //  for(Object elemento: miLista){
+  //    System.out.println("Dia de la semana: " + elemento);
+  //  }
+    
+    //Funciones lambda (funcion anonima de un codigo muy compacto)
+    miLista.forEach(elemento -> {
+      System.out.println("Elemento: " + elemento);
+    });
+
+    miLista.forEach(System.out::println);
+    System.out.println();
+
+    List<String> nombres = Arrays.asList("Carla", "josefa", "irene", "manuel", "jose");
+    System.out.println("\nLista de nombres: ");
+    nombres.forEach(System.out::println);
   }
 }

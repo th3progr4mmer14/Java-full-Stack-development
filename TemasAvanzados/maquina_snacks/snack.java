@@ -1,7 +1,9 @@
 package maquina_snacks;
 import java.util.Objects;
+import java.io.Serializable;
 
-public class Snack {
+
+public class Snack implements Serializable {
 
   @Override
   public int hashCode() {
@@ -22,15 +24,17 @@ public class Snack {
     Snack otro = (Snack) obj;
     return this.idSnack == otro.idSnack && Objects.equals(this.nombre, otro.nombre) && this.precio == otro.precio;
   }
-
+  
+  public Snack(){
+      this.idSnack = ++Snack.contadorSnacks;
+  }
   private static int contadorSnacks;
   private int idSnack;
   private String nombre;
   private double precio;
 
   public Snack(String nombre, double precio){
-    
-    this.idSnack = ++contadorSnacks;
+    this(); 
     this.nombre = nombre;
     this.precio = precio;
   }
@@ -60,8 +64,5 @@ public class Snack {
     return "id: " + this.idSnack
     + ", Nombre: " + this.nombre
     + ", Precio: " + this.precio;
-  }
-public static void main(String[] args) {
-
   }
 }
